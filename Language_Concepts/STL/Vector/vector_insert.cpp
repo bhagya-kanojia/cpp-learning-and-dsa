@@ -1,33 +1,38 @@
+// Add vector element insertion using insert()
 
-
-#include<iostream>
+#include <iostream>
 #include <vector>
 using namespace std;
 
 int main()
 {
-    int inp, pos;
-    vector<int> a;
+    int num;
+    vector<int> a ;
     for (int i = 0; i < 5; i++)
     {
-        cout<<"Enter the element "<<i+1<<" : ";
-        cin>>inp;
-        a.push_back(inp);
+        cout<<"Enter the number "<<i+1<<" at index "<<i<<" : ";
+        cin>>num;
+        a.push_back(num);
     }
 
+    int pos, inp;
     vector<int>::iterator it;
-    for(it=a.begin(); it!=a.end(); it++)
-    {
-        cout<<*it<<", ";        
-    }
-    cout<<"\nEnter the element : ";
-    cin>>inp;
-    cout<<"\nat what position form the 0 : ";
+    cout<<"Enter the index you want to update : ";
     cin>>pos;
+    cout<<"Enter the number : ";
+    cin>>inp;
 
-    a.insert(a.begin() + pos, inp );
-    for(it=a.begin(); it!=a.end(); it++)
+    if(pos<=5 && pos>=0)
     {
-        cout<<*it<<", ";        
+        a.insert(a.begin()+pos, inp);
     }
+    else
+    {
+        cout<<"invalid input at index!";
+    }
+    for(it = a.begin(); it!=a.end();it++)
+    {
+        cout<<*it<<", ";
+    }
+    
 }
