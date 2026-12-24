@@ -25,7 +25,7 @@ int main()
     cin>>pos1;
     cout<<"Enter the ending index of the range of element to delete : ";
     cin>>pos2;
-    if(pos2<10 && pos1>=0 && pos1<pos2 && pos2>0)
+    if(pos1 >= 0 && pos1 < 10 && pos2 >= 0 && pos2 < 10 && pos1 <= pos2)
     {
         a.erase(a.begin()+pos1, a.begin()+pos2+1);
     }
